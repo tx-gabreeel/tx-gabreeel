@@ -7,6 +7,14 @@
 
 Estudo Python e SQL e busco meu primeiro estágio em **dados, IA ou desenvolvimento de software**. Nos meus projetos, gosto de entender como os dados entram em uma aplicação, como as regras mudam seu comportamento e como testar essas mudanças.
 
+## Experiência profissional
+
+### Mindrift · AI Model Evaluator (Freelancer)
+
+*Dezembro de 2026*
+
+- Avaliação comparativa de imagens geradas por IA, análise de aderência a instruções e identificação de diferenças visuais conforme critérios de qualidade.
+
 ## Projetos em destaque
 
 | Projeto | O que fiz | Tecnologias e links |
@@ -17,6 +25,14 @@ Estudo Python e SQL e busco meu primeiro estágio em **dados, IA ou desenvolvime
 ## English
 
 I’m studying Data Science and Artificial Intelligence at UTFPR in Londrina, Brazil. I’m building my Python and SQL skills and looking for an **internship in data, AI, or software development**.
+
+### Professional experience
+
+**Mindrift · AI Model Evaluator (Freelancer)** — December 2026
+
+- Comparative evaluation of AI-generated images, assessment of instruction adherence, and identification of visual differences against quality criteria.
+
+### Featured projects
 
 - **[Prisma](https://github.com/tx-gabreeel/Prisma-app)** is an AI-assisted personal project. I worked on spreadsheet imports, financial dashboards with sample data, and browser storage.
 - **[Fortaleza dos Selos](https://github.com/tx-gabreeel/fortaleza-dos-selos-pc-v27)** is a team coursework project built in Godot. I contributed to development and tested how answers to combinatorics questions affect progression.
